@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="google-site-verification" content="I70rnxGO56RzgScOR1vn_QcVQdlCIlq1RG5VDWt5rrc" />
 <title>RavenWood Games · Minijuegos web</title>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
 <style>
@@ -50,8 +51,6 @@ footer{text-align:center;color:var(--mut);padding:30px 16px;font-size:14px;borde
 .modal{position:fixed;inset:0;background:rgba(0,0,0,.82);display:none;align-items:center;justify-content:center;z-index:50;padding:10px}
 .modal.on{display:flex}
 .box{background:#0f0f1a;border:1px solid #2a2a40;border-radius:18px;padding:14px;width:min(680px,100%);max-height:96vh;overflow:auto}
-.addr{display:flex;align-items:center;gap:8px;background:#161624;border:1px solid #242438;border-radius:999px;padding:7px 14px;font-size:13px;color:#cbd5e1;margin-bottom:12px;white-space:nowrap;overflow:hidden}
-#url{overflow:hidden;text-overflow:ellipsis;color:#4ade80}
 .mhd{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:6px}
 .mhd h2{margin:0;font-size:20px}
 .mhd small{color:var(--mut)}
@@ -144,7 +143,6 @@ footer{text-align:center;color:var(--mut);padding:30px 16px;font-size:14px;borde
 
 <div class="modal" id="mo">
   <div class="box">
-    <div class="addr"><span>🔒</span><span id="url"></span></div>
     <div class="mhd">
       <div><h2 id="mt"></h2><small id="mh"></small></div>
       <div class="tools">
@@ -821,7 +819,6 @@ function openG(g,d){
   g.dif=d;cur=g;
   $('#mt').textContent=g.t;
   $('#mh').textContent=g.ctl;
-  $('#url').textContent=`ravenwoodgames.dev.ar/games/${g.slug}-${DK[d]}/`;
   $('#trk').textContent='🎵 '+TR[g.slug].n;
   const db=$('#dbd');db.textContent=DN[d];db.style.background=DC[d];
   const lv=$('#lvls');lv.innerHTML='';
